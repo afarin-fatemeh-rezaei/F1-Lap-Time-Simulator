@@ -20,124 +20,128 @@ The final output is an interactive command-line tool that accepts a driver, team
 ## Physics Formulas
 
 ### Distance between consecutive telemetry points
-\[
-d = \sqrt{(X_i - X_{i-1})^2 + (Y_i - Y_{i-1})^2}
-\]
+
+$$d = \sqrt{(X_i - X_{i-1})^2 + (Y_i - Y_{i-1})^2}$$
+
 
 ### Cumulative distance along track
-\[
-D_i = \sum_{k=1}^{i} d_k
-\]
+
+$$D_i = \sum_{k=1}^{i} d_k$$
+
 
 ### Turn angle between two vectors
-\[
-\alpha = \arccos\left( \frac{ \vec{v_1} \cdot \vec{v_2} }{ |\vec{v_1}| \, |\vec{v_2}| } \right)
-\]
+
+$$\alpha = \arccos\left( \frac{ \vec{v_1} \cdot \vec{v_2} }{ |\vec{v_1}| \, |\vec{v_2}| } \right)$$
+
 
 ### Corner radius (circumradius of triangle)
-\[
-R = \frac{abc}{4 \Delta}
-\]
+
+$$R = \frac{abc}{4 \Delta}$$
+
 where \(a,b,c\) are side lengths and \(\Delta\) is the triangle area.
 
 ### Segment length for a corner
-\[
-L = R \times \theta
-\]
+
+$$L = R \times \theta$$
+
 
 ### Elevation change across a segment
-\[
-\Delta z = z_{\text{end}} - z_{\text{start}}
-\]
+
+$$\Delta z = z_{\text{end}} - z_{\text{start}}$$
+
 
 ### Speed‑dependent downforce
-\[
-F_{\text{down}} = \frac{1}{2} \rho \, C_l A \, v^2
-\]
+
+$$F_{\text{down}} = \frac{1}{2} \rho \, C_l A \, v^2$$
+
 
 ### Load‑sensitive tyre friction (simplified Pacejka)
-\[
-\mu(F_z) = \mu_0 \left( 1 - k \left( \frac{F_z}{F_{\text{ref}}} - 1 \right) \right)
-\]
+
+$$\mu(F_z) = \mu_0 \left( 1 - k \left( \frac{F_z}{F_{\text{ref}}} - 1 \right) \right)$$
+
 
 ### Slip‑angle saturation model
-\[
+
+$$
 F_{\text{lat}} =
 \begin{cases}
-F_{\text{peak}} \cdot \dfrac{\alpha}{\alpha_{\text{peak}}}, & \alpha < \alpha_{\text{peak}} \\[6pt]
+F_{\text{peak}} \cdot \dfrac{\alpha}{\alpha_{\text{peak}}}, & \alpha < \alpha_{\text{peak}} \\
 F_{\text{peak}}, & \alpha \ge \alpha_{\text{peak}}
 \end{cases}
-\]
+$$
+
 
 ### Top speed on a straight (power balance)
-\[
-\frac{P}{v} = \frac{1}{2} \rho \, C_d A \, v^2 + C_{rr} m g
-\]
+
+$$\frac{P}{v} = \frac{1}{2} \rho \, C_d A \, v^2 + C_{rr} m g$$
+
 
 ### Acceleration on a straight (including slope)
-\[
-a = \frac{F_{\text{engine}} - F_{\text{drag}} - F_{\text{roll}} - m g \sin\theta}{m}
-\]
+
+$$a = \frac{F_{\text{engine}} - F_{\text{drag}} - F_{\text{roll}} - m g \sin\theta}{m}$$
+
 
 ### Braking deceleration (including downforce and slope)
-\[
-a_{\text{brake}} = \mu_{\text{long}}(F_z) \left( g \cos\theta + \frac{F_{\text{down}}}{m} \right) + g \sin\theta
-\]
+
+$$a_{\text{brake}} = \mu_{\text{long}}(F_z) \left( g \cos\theta + \frac{F_{\text{down}}}{m} \right) + g \sin\theta$$
+
 capped at \(5g\) (49 m/s²).
 
 ### Cornering speed (force balance)
 Find \(v\) such that:
-\[
-F_{\text{available}} = \frac{m v^2}{r}
-\]
+
+$$F_{\text{available}} = \frac{m v^2}{r}$$
+
 where \(F_{\text{available}}\) is computed using the slip‑angle and load‑sensitive friction model.
 
 ### Objective function for base physics calibration (MAE)
-\[
-\text{MAE} = \frac{1}{N} \sum_{i=1}^{N} \left| t_{\text{sim},i} - t_{\text{real},i} \right|
-\]
+
+$$\text{MAE} = \frac{1}{N} \sum_{i=1}^{N} \left| t_{\text{sim},i} - t_{\text{real},i} \right|$$
+
 
 ### Track factor calculation
-\[
-\text{track\_factor} = \text{median}\left( \frac{t_{\text{real}}}{t_{\text{base}}} \right)_{\text{reference driver}}
-\]
+
+$$
+\text{track\-factor} = \text{median}\left( \frac{t_{\text{real}}}{t_{\text{base}}} \right)_{\text{reference driver}}
+$$
+
 
 ### Ridge regression objective function
-\[
-\mathcal{L} = \sum_{i=1}^{N} \left( y_i - \beta_0 - \sum_{j} \beta_j X_{ij} \right)^2 + \alpha \sum_{j} \beta_j^2
-\]
+
+$$\mathcal{L} = \sum_{i=1}^{N} \left( y_i - \beta_0 - \sum_{j} \beta_j X_{ij} \right)^2 + \alpha \sum_{j} \beta_j^2$$
+
 where:
-- \( y_i = \log(t_{\text{real},i}) - \log(t_{\text{base},i} \times \text{track\_factor}_i) \)
-- \( X_{ij} \) are one‑hot indicators for team (non‑baseline) and driver (non‑baseline)
-- \( \beta_0 \) is the intercept
-- \( \beta_j \) are the team and driver coefficients
-- \( \alpha \) is the regularization strength (Ridge penalty)
+- $ y_i = \log(t_{\text{real},i}) - \log(t_{\text{base},i} \times \text{track\-factor}_i) $$
+- $ X_{ij} $ are one‑hot indicators for team (non‑baseline) and driver (non‑baseline)
+- $ \beta_0 $ is the intercept
+- $ \beta_j $ are the team and driver coefficients
+- $ \alpha $ is the regularization strength (Ridge penalty)
 
 ### Multiplicative team factors
 For a non‑baseline team \( t \):
-\[
-\text{team\_factor}_t = \exp(\beta_0 + \beta_t)
-\]
+
+$$\text{team\-factor}_t = \exp(\beta_0 + \beta_t)$$
+
 For the baseline team:
-\[
-\text{team\_factor}_{\text{baseline}} = \exp(\beta_0)
-\]
+
+$$\text{team\-factor}_{\text{baseline}} = \exp(\beta_0)$$
+
 
 ### Multiplicative driver factors
 For a non‑baseline driver \( d \):
-\[
-\text{driver\_factor}_d = \exp(\beta_0 + \beta_d)
-\]
+
+$$\text{driver\-factor}_d = \exp(\beta_0 + \beta_d)$$
+
 For the baseline driver:
-\[
-\text{driver\_factor}_{\text{baseline}} = \exp(\beta_0)
-\]
+
+$$\text{driver\-factor}_{\text{baseline}} = \exp(\beta_0)$$
+
 
 ### Final prediction formula
-\[
-\log(t_{\text{pred}}) = \log(t_{\text{base}}) + \log(\text{track\_factor}) + \beta_0 + \beta_{\text{team}} + \beta_{\text{driver}}
-\]
-where \( \beta_{\text{team}} \) and \( \beta_{\text{driver}} \) are 0 for baseline entries.
+
+$$\log(t_{\text{pred}}) = \log(t_{\text{base}}) + \log(\text{track\-factor}) + \beta_0 + \beta_{\text{team}} + \beta_{\text{driver}}$$
+
+where $ \beta_{\text{team}} $ and $ \beta_{\text{driver}} $ are 0 for baseline entries.
 
 ## Code Files
 
