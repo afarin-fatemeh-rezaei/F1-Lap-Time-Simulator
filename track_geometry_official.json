@@ -1,0 +1,3782 @@
+{
+  "Bahrain Grand Prix": {
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 715.6,
+        "elevation_change_m": 30.984943403837832
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 77.6,
+        "elevation_change_m": -6.933742307054871
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 145.4,
+        "elevation_change_m": 68.58097102037446
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 160.2,
+        "elevation_change_m": 52.40658937021786
+      },
+      {
+        "type": "straight",
+        "length_m": 360.0,
+        "elevation_change_m": -6.922743246800998
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 88.2,
+        "elevation_change_m": -21.85996351070313
+      },
+      {
+        "type": "straight",
+        "length_m": 81.1,
+        "elevation_change_m": -22.33358819287143
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 138.1,
+        "elevation_change_m": -87.82734073937768
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 135.1,
+        "elevation_change_m": 48.048894614540586
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 177.4,
+        "elevation_change_m": -34.159076479420776
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 144.3,
+        "elevation_change_m": -5.289038540468027e-07
+      },
+      {
+        "type": "straight",
+        "length_m": 124.5,
+        "elevation_change_m": -1.3642420526593924e-12
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 129.7,
+        "elevation_change_m": 0.04680789480735825
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 74.9,
+        "elevation_change_m": 16.83502382205731
+      },
+      {
+        "type": "straight",
+        "length_m": 564.7,
+        "elevation_change_m": 108.97592721362274
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 169.0,
+        "elevation_change_m": -27.780421158261227
+      },
+      {
+        "type": "straight",
+        "length_m": 103.1,
+        "elevation_change_m": -18.104907067802742
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 171.8,
+        "elevation_change_m": -48.25246756605157
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 85.9,
+        "elevation_change_m": -17.737948709418788
+      },
+      {
+        "type": "straight",
+        "length_m": 625.1,
+        "elevation_change_m": -33.982014428951885
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 111.8,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 58.5,
+        "elevation_change_m": 0.0
+      }
+    ]
+  },
+  "Saudi Arabian Grand Prix": {
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 486.6,
+        "elevation_change_m": -4.252190214192538
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 119.3,
+        "elevation_change_m": 0.1819836205835088
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 28.3,
+        "elevation_change_m": 0.24149296111471585
+      },
+      {
+        "type": "straight",
+        "length_m": 72.7,
+        "elevation_change_m": 1.7933914131495357
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 44.4,
+        "elevation_change_m": 0.6811455954358365
+      },
+      {
+        "type": "straight",
+        "length_m": 220.9,
+        "elevation_change_m": 14.199095534238396
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 50.7,
+        "elevation_change_m": -5.974912890823177
+      },
+      {
+        "type": "straight",
+        "length_m": 44.7,
+        "elevation_change_m": -7.000638282062738
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 24.3,
+        "elevation_change_m": -4.256549987145846
+      },
+      {
+        "type": "straight",
+        "length_m": 86.1,
+        "elevation_change_m": 11.731724453616906
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 40.5,
+        "elevation_change_m": 7.111692552632817
+      },
+      {
+        "type": "straight",
+        "length_m": 45.0,
+        "elevation_change_m": 2.4461708314501323
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 39.8,
+        "elevation_change_m": -3.846319406994951
+      },
+      {
+        "type": "straight",
+        "length_m": 45.1,
+        "elevation_change_m": -5.667596185691565
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 6.4,
+        "elevation_change_m": -1.125852534863668
+      },
+      {
+        "type": "straight",
+        "length_m": 45.9,
+        "elevation_change_m": -4.583897011614809
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 112.9,
+        "elevation_change_m": -4.998826965428933
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 175.2,
+        "elevation_change_m": -2.6992231579858412
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 19.3,
+        "elevation_change_m": 1.653526073441924
+      },
+      {
+        "type": "straight",
+        "length_m": 63.0,
+        "elevation_change_m": 5.10685218629024
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 5.5,
+        "elevation_change_m": 0.8675731538366307
+      },
+      {
+        "type": "straight",
+        "length_m": 434.9,
+        "elevation_change_m": -2.606531317095957
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 111.6,
+        "elevation_change_m": -0.45441450415607676
+      },
+      {
+        "type": "straight",
+        "length_m": 130.5,
+        "elevation_change_m": 5.4527426480325545
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 84.5,
+        "elevation_change_m": -6.0
+      },
+      {
+        "type": "straight",
+        "length_m": 108.8,
+        "elevation_change_m": 3.7875259699626156
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 31.5,
+        "elevation_change_m": 3.701020992050829
+      },
+      {
+        "type": "straight",
+        "length_m": 93.4,
+        "elevation_change_m": -3.7239417151962613
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 14.5,
+        "elevation_change_m": -1.498080496014282
+      },
+      {
+        "type": "straight",
+        "length_m": 82.3,
+        "elevation_change_m": -2.355280307788803
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 8.8,
+        "elevation_change_m": 0.5526245512665184
+      },
+      {
+        "type": "straight",
+        "length_m": 151.2,
+        "elevation_change_m": 10.993472230633373
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 49.9,
+        "elevation_change_m": -3.3918426265826724
+      },
+      {
+        "type": "straight",
+        "length_m": 153.3,
+        "elevation_change_m": -9.712442565337213
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 15.4,
+        "elevation_change_m": -0.36183384064530344
+      },
+      {
+        "type": "straight",
+        "length_m": 184.5,
+        "elevation_change_m": 0.21627544714878866
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 18.9,
+        "elevation_change_m": 1.6444664508120326
+      },
+      {
+        "type": "straight",
+        "length_m": 179.7,
+        "elevation_change_m": -1.8644976582308743
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 14.4,
+        "elevation_change_m": -0.2258157545114159
+      },
+      {
+        "type": "straight",
+        "length_m": 211.1,
+        "elevation_change_m": 6.517865536852199
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 2.4,
+        "elevation_change_m": 0.07331671385615834
+      },
+      {
+        "type": "straight",
+        "length_m": 66.8,
+        "elevation_change_m": -1.6646035135329527
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 34.8,
+        "elevation_change_m": -4.308535552725232
+      },
+      {
+        "type": "straight",
+        "length_m": 54.8,
+        "elevation_change_m": -1.3043153795038336
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 54.7,
+        "elevation_change_m": -0.0757252755610125
+      },
+      {
+        "type": "straight",
+        "length_m": 234.9,
+        "elevation_change_m": 0.012448962306905287
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 5.4,
+        "elevation_change_m": 0.009354219967846689
+      },
+      {
+        "type": "straight",
+        "length_m": 334.9,
+        "elevation_change_m": -0.021455865660470863
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 38.6,
+        "elevation_change_m": 0.783368485809504
+      },
+      {
+        "type": "straight",
+        "length_m": 259.4,
+        "elevation_change_m": 7.317168305906478
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 94.6,
+        "elevation_change_m": -1.191477559031398
+      }
+    ]
+  },
+  "Australian Grand Prix": {
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 342.5,
+        "elevation_change_m": -6.13180895345873
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 79.2,
+        "elevation_change_m": 6.382884199249943
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 175.1,
+        "elevation_change_m": 1.5671656231563134
+      },
+      {
+        "type": "straight",
+        "length_m": 336.1,
+        "elevation_change_m": 0.708273616611649
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 163.8,
+        "elevation_change_m": 7.330267725644944
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 174.3,
+        "elevation_change_m": -5.781694361837623
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 177.4,
+        "elevation_change_m": 2.959542809955778
+      },
+      {
+        "type": "straight",
+        "length_m": 219.2,
+        "elevation_change_m": -0.6497972025393182
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 62.5,
+        "elevation_change_m": 2.8559793734689976
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 159.2,
+        "elevation_change_m": -5.864941285228923
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 143.2,
+        "elevation_change_m": 2.2445107866457334
+      },
+      {
+        "type": "straight",
+        "length_m": 851.6,
+        "elevation_change_m": 7.329519719505498
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 140.3,
+        "elevation_change_m": -4.733007474983253
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 174.7,
+        "elevation_change_m": -5.666351469364045
+      },
+      {
+        "type": "straight",
+        "length_m": 480.3,
+        "elevation_change_m": -4.901183812276358
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 89.3,
+        "elevation_change_m": 3.9162615953854782
+      },
+      {
+        "type": "straight",
+        "length_m": 106.0,
+        "elevation_change_m": 2.557675534423751
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 90.3,
+        "elevation_change_m": -3.252427561150398
+      },
+      {
+        "type": "straight",
+        "length_m": 14.5,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 164.1,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 172.8,
+        "elevation_change_m": 0.0
+      }
+    ]
+  },
+  "Emilia Romagna Grand Prix": {
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 245.1,
+        "elevation_change_m": 10.527319197599127
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 24.3,
+        "elevation_change_m": 2.7808267757970953
+      },
+      {
+        "type": "straight",
+        "length_m": 483.6,
+        "elevation_change_m": 20.34122538927602
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 150.3,
+        "elevation_change_m": 3.684221469767749
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 142.0,
+        "elevation_change_m": 8.700810917236595
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 170.7,
+        "elevation_change_m": 11.42080564291382
+      },
+      {
+        "type": "straight",
+        "length_m": 262.4,
+        "elevation_change_m": 46.069189558042694
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 41.1,
+        "elevation_change_m": 31.42939623371592
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 156.9,
+        "elevation_change_m": 111.06245571935028
+      },
+      {
+        "type": "straight",
+        "length_m": 8.7,
+        "elevation_change_m": 5.457175808602415
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 149.6,
+        "elevation_change_m": 79.0401916315111
+      },
+      {
+        "type": "straight",
+        "length_m": 181.3,
+        "elevation_change_m": -36.7710788772456
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 98.0,
+        "elevation_change_m": -117.67465998430362
+      },
+      {
+        "type": "straight",
+        "length_m": 54.6,
+        "elevation_change_m": -29.30081935106284
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 132.1,
+        "elevation_change_m": 32.08636176080438
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 139.4,
+        "elevation_change_m": 104.9348078662581
+      },
+      {
+        "type": "straight",
+        "length_m": 119.7,
+        "elevation_change_m": 16.199102097491277
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 10.6,
+        "elevation_change_m": 1.216733066343295
+      },
+      {
+        "type": "straight",
+        "length_m": 49.0,
+        "elevation_change_m": 6.5413531198896635
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 53.8,
+        "elevation_change_m": -9.072235979785546
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 153.9,
+        "elevation_change_m": -54.01029811221247
+      },
+      {
+        "type": "straight",
+        "length_m": 140.0,
+        "elevation_change_m": -48.44766425376304
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 155.0,
+        "elevation_change_m": -170.8278686505082
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 160.3,
+        "elevation_change_m": -32.70470680963513
+      },
+      {
+        "type": "straight",
+        "length_m": 375.5,
+        "elevation_change_m": 7.506107306868444
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 44.7,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "straight",
+        "length_m": 105.9,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 44.0,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "straight",
+        "length_m": 20.0,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 93.8,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "straight",
+        "length_m": 92.7,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 159.8,
+        "elevation_change_m": 0.0
+      }
+    ]
+  },
+  "Miami Grand Prix": {
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 364.4,
+        "elevation_change_m": -5.261578459536906
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 107.4,
+        "elevation_change_m": -1.6922247175430698
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 142.6,
+        "elevation_change_m": 8.337172712852436
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 178.2,
+        "elevation_change_m": -6.199355531388221
+      },
+      {
+        "type": "straight",
+        "length_m": 311.0,
+        "elevation_change_m": 0.6696815670245826
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 124.6,
+        "elevation_change_m": -2.7068589414560336
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 172.6,
+        "elevation_change_m": 2.622893169437617
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 165.6,
+        "elevation_change_m": 1.2951419225271934
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 77.1,
+        "elevation_change_m": 0.47788010245577084
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 102.7,
+        "elevation_change_m": -2.7865637288942935
+      },
+      {
+        "type": "straight",
+        "length_m": 417.9,
+        "elevation_change_m": -2.5395315572658603
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 0.4,
+        "elevation_change_m": 0.012532644505483859
+      },
+      {
+        "type": "straight",
+        "length_m": 281.4,
+        "elevation_change_m": 0.793201061753706
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 14.5,
+        "elevation_change_m": -0.41230573592645214
+      },
+      {
+        "type": "straight",
+        "length_m": 550.9,
+        "elevation_change_m": 2.4944149619105076
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 74.4,
+        "elevation_change_m": -0.13647040197130877
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 175.7,
+        "elevation_change_m": 0.21191537265843863
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 125.2,
+        "elevation_change_m": 0.9283900117670498
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 78.3,
+        "elevation_change_m": -0.00021415553274550803
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 163.2,
+        "elevation_change_m": 3.2636874258958812
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 177.0,
+        "elevation_change_m": -4.707017888001218
+      },
+      {
+        "type": "straight",
+        "length_m": 1057.4,
+        "elevation_change_m": 5.446582414912399
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 135.7,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 104.2,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "straight",
+        "length_m": 139.4,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 0.8,
+        "elevation_change_m": 0.0
+      }
+    ]
+  },
+  "Spanish Grand Prix": {
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 817.8,
+        "elevation_change_m": -83.99642340275955
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 74.5,
+        "elevation_change_m": 34.10148793058761
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 155.8,
+        "elevation_change_m": 105.00788255541988
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 154.1,
+        "elevation_change_m": 37.06135795119235
+      },
+      {
+        "type": "straight",
+        "length_m": 276.1,
+        "elevation_change_m": 36.54215378198796
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 174.7,
+        "elevation_change_m": -47.77142089317408
+      },
+      {
+        "type": "straight",
+        "length_m": 98.6,
+        "elevation_change_m": -55.94650246580363
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 146.8,
+        "elevation_change_m": -81.09481734833184
+      },
+      {
+        "type": "straight",
+        "length_m": 51.3,
+        "elevation_change_m": 6.999678948987139
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 103.3,
+        "elevation_change_m": 85.33899470713163
+      },
+      {
+        "type": "straight",
+        "length_m": 17.2,
+        "elevation_change_m": 9.9911236552432
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 63.0,
+        "elevation_change_m": 69.27543230181391
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 162.2,
+        "elevation_change_m": 38.376584814289345
+      },
+      {
+        "type": "straight",
+        "length_m": 77.3,
+        "elevation_change_m": -8.944403536436766
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 56.8,
+        "elevation_change_m": -11.554867498456815
+      },
+      {
+        "type": "straight",
+        "length_m": 398.5,
+        "elevation_change_m": 31.398972837232805
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 142.1,
+        "elevation_change_m": 45.49344302801683
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 76.6,
+        "elevation_change_m": -56.227791124440955
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 89.5,
+        "elevation_change_m": -66.62584480729606
+      },
+      {
+        "type": "straight",
+        "length_m": 69.3,
+        "elevation_change_m": -30.471266687751722
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 117.7,
+        "elevation_change_m": -41.888053359305104
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 178.9,
+        "elevation_change_m": -15.062781403838017
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 177.0,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 86.9,
+        "elevation_change_m": 0.0
+      }
+    ]
+  },
+  "Monaco Grand Prix": {
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 193.5,
+        "elevation_change_m": 34.70837676921474
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 82.5,
+        "elevation_change_m": 105.93441100110567
+      },
+      {
+        "type": "straight",
+        "length_m": 273.7,
+        "elevation_change_m": 213.91837337429968
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 37.4,
+        "elevation_change_m": 6.551384883223477
+      },
+      {
+        "type": "straight",
+        "length_m": 77.9,
+        "elevation_change_m": 8.720289620015137
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 65.9,
+        "elevation_change_m": 19.559588294392483
+      },
+      {
+        "type": "straight",
+        "length_m": 57.1,
+        "elevation_change_m": -20.557052332316402
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 16.7,
+        "elevation_change_m": -22.04471739526241
+      },
+      {
+        "type": "straight",
+        "length_m": 116.6,
+        "elevation_change_m": -87.79286855291161
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 109.4,
+        "elevation_change_m": -143.48125501722768
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 162.1,
+        "elevation_change_m": -75.67292360454917
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 71.4,
+        "elevation_change_m": -0.1394536682209946
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 59.3,
+        "elevation_change_m": -0.8234003462874853
+      },
+      {
+        "type": "straight",
+        "length_m": 211.1,
+        "elevation_change_m": -21.559584750028876
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 80.3,
+        "elevation_change_m": -30.122344425399774
+      },
+      {
+        "type": "straight",
+        "length_m": 241.6,
+        "elevation_change_m": -5.559760032583199
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 19.7,
+        "elevation_change_m": -0.696602967199567
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 111.4,
+        "elevation_change_m": -3.8263514081692733
+      },
+      {
+        "type": "straight",
+        "length_m": 90.1,
+        "elevation_change_m": -0.7710508054886418
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 48.8,
+        "elevation_change_m": -0.4653104189983992
+      },
+      {
+        "type": "straight",
+        "length_m": 24.0,
+        "elevation_change_m": 0.17465768784512647
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 100.8,
+        "elevation_change_m": 31.230705626168856
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 177.7,
+        "elevation_change_m": -7.16021305239309
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 32.7,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 164.6,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 126.1,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 35.2,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 129.6,
+        "elevation_change_m": 0.0
+      }
+    ]
+  },
+  "Azerbaijan Grand Prix": {
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 293.0,
+        "elevation_change_m": -0.2166298860945517
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 28.7,
+        "elevation_change_m": 2.3199785332993486
+      },
+      {
+        "type": "straight",
+        "length_m": 226.1,
+        "elevation_change_m": 8.474172152000392
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 102.2,
+        "elevation_change_m": 5.428763989878007
+      },
+      {
+        "type": "straight",
+        "length_m": 714.1,
+        "elevation_change_m": 4.018295795997318
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 67.9,
+        "elevation_change_m": -2.728438902613874
+      },
+      {
+        "type": "straight",
+        "length_m": 18.1,
+        "elevation_change_m": -1.0297954450098814
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 171.8,
+        "elevation_change_m": -11.455860061803918
+      },
+      {
+        "type": "straight",
+        "length_m": 33.0,
+        "elevation_change_m": -0.5440103706727655
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 173.4,
+        "elevation_change_m": 3.8122112963815766
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 2.3,
+        "elevation_change_m": 0.02680201422197115
+      },
+      {
+        "type": "straight",
+        "length_m": 304.1,
+        "elevation_change_m": 6.094577740622526
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 89.2,
+        "elevation_change_m": 14.671718461137942
+      },
+      {
+        "type": "straight",
+        "length_m": 76.1,
+        "elevation_change_m": 69.1984799057484
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 43.1,
+        "elevation_change_m": -12.516915345544646
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 41.4,
+        "elevation_change_m": 41.032362229563816
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 14.5,
+        "elevation_change_m": 19.95945528032867
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 163.7,
+        "elevation_change_m": 111.10178087332217
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 165.7,
+        "elevation_change_m": -6.459720690998239
+      },
+      {
+        "type": "straight",
+        "length_m": 174.4,
+        "elevation_change_m": -38.79852392923134
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 87.3,
+        "elevation_change_m": -138.6395384143317
+      },
+      {
+        "type": "straight",
+        "length_m": 122.0,
+        "elevation_change_m": -48.99304643555149
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 38.0,
+        "elevation_change_m": -14.688178359168006
+      },
+      {
+        "type": "straight",
+        "length_m": 158.6,
+        "elevation_change_m": -6.86359741522611
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 29.2,
+        "elevation_change_m": 2.011903327335233
+      },
+      {
+        "type": "straight",
+        "length_m": 245.5,
+        "elevation_change_m": 3.6295315980318605
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 94.9,
+        "elevation_change_m": -0.0821209792367199
+      },
+      {
+        "type": "straight",
+        "length_m": 95.5,
+        "elevation_change_m": 0.1969663513346802
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 23.4,
+        "elevation_change_m": -0.4826035852889561
+      },
+      {
+        "type": "straight",
+        "length_m": 205.9,
+        "elevation_change_m": -3.5621179185372966
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 0.9,
+        "elevation_change_m": -0.03100899299332127
+      },
+      {
+        "type": "straight",
+        "length_m": 154.6,
+        "elevation_change_m": -1.660235960415804
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 5.7,
+        "elevation_change_m": 0.4746943783364088
+      },
+      {
+        "type": "straight",
+        "length_m": 294.2,
+        "elevation_change_m": 7.881561342393269
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 22.1,
+        "elevation_change_m": 0.2681392274336929
+      }
+    ]
+  },
+  "Canadian Grand Prix": {
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 223.9,
+        "elevation_change_m": 4.999180824473285
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 37.2,
+        "elevation_change_m": 0.9988876665703117
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 143.4,
+        "elevation_change_m": 41.24989911813972
+      },
+      {
+        "type": "straight",
+        "length_m": 123.1,
+        "elevation_change_m": -1.7398823077421355
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 136.6,
+        "elevation_change_m": -44.494581779039066
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 169.9,
+        "elevation_change_m": 13.092735783452298
+      },
+      {
+        "type": "straight",
+        "length_m": 62.8,
+        "elevation_change_m": 12.040898383317938
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 18.7,
+        "elevation_change_m": 5.021116038752638
+      },
+      {
+        "type": "straight",
+        "length_m": 199.1,
+        "elevation_change_m": 4.811254224596524
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 2.0,
+        "elevation_change_m": -0.34487937111256883
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 145.5,
+        "elevation_change_m": -1.1900348480990317
+      },
+      {
+        "type": "straight",
+        "length_m": 444.8,
+        "elevation_change_m": -4.527101524902804
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 123.6,
+        "elevation_change_m": -0.8354872847763488
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 146.9,
+        "elevation_change_m": -3.1923326037555455
+      },
+      {
+        "type": "straight",
+        "length_m": 354.2,
+        "elevation_change_m": -14.16997632114024
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 126.1,
+        "elevation_change_m": -10.892833669757522
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 88.4,
+        "elevation_change_m": -3.2644369079361013
+      },
+      {
+        "type": "straight",
+        "length_m": 144.7,
+        "elevation_change_m": -0.35146456754203825
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 170.5,
+        "elevation_change_m": 4.795491919252541
+      },
+      {
+        "type": "straight",
+        "length_m": 442.8,
+        "elevation_change_m": -1.4000324758073077
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 140.0,
+        "elevation_change_m": 0.39276052752873625
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 178.2,
+        "elevation_change_m": 0.0
+      }
+    ]
+  },
+  "British Grand Prix": {
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 457.8,
+        "elevation_change_m": 53.34423149405802
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 82.9,
+        "elevation_change_m": 17.632189241576043
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 176.5,
+        "elevation_change_m": 23.769227471102113
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 176.3,
+        "elevation_change_m": 5.05142039631437
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 174.1,
+        "elevation_change_m": 0.6641780170921265
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 95.0,
+        "elevation_change_m": -2.9668599065980743
+      },
+      {
+        "type": "straight",
+        "length_m": 567.4,
+        "elevation_change_m": -30.67289273191909
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 89.2,
+        "elevation_change_m": -8.957751966462183
+      },
+      {
+        "type": "straight",
+        "length_m": 55.0,
+        "elevation_change_m": 2.9333265878872226
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 121.7,
+        "elevation_change_m": 6.487809054302716
+      },
+      {
+        "type": "straight",
+        "length_m": 145.7,
+        "elevation_change_m": 10.94297585744198
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 107.4,
+        "elevation_change_m": 9.794471022217067
+      },
+      {
+        "type": "straight",
+        "length_m": 368.8,
+        "elevation_change_m": 23.707773028365864
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 63.2,
+        "elevation_change_m": -3.4831396693543866
+      },
+      {
+        "type": "straight",
+        "length_m": 351.8,
+        "elevation_change_m": -10.70664707443757
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 141.3,
+        "elevation_change_m": -29.852911695608327
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 158.6,
+        "elevation_change_m": -11.669789470792011
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 6.9,
+        "elevation_change_m": -0.5988255331205892
+      },
+      {
+        "type": "straight",
+        "length_m": 115.4,
+        "elevation_change_m": -7.866577463279327
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 17.3,
+        "elevation_change_m": -1.901283634874062
+      },
+      {
+        "type": "straight",
+        "length_m": 16.5,
+        "elevation_change_m": -0.7346276782368477
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 142.8,
+        "elevation_change_m": -9.010920924265065
+      },
+      {
+        "type": "straight",
+        "length_m": 600.1,
+        "elevation_change_m": -19.244737470517066
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 146.9,
+        "elevation_change_m": -9.882912126272913
+      },
+      {
+        "type": "straight",
+        "length_m": 199.7,
+        "elevation_change_m": -7.569559834127176
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 142.8,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 141.2,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 98.7,
+        "elevation_change_m": 0.0
+      }
+    ]
+  },
+  "Austrian Grand Prix": {
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 437.3,
+        "elevation_change_m": 153.59913148914984
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 106.6,
+        "elevation_change_m": 30.39152946727245
+      },
+      {
+        "type": "straight",
+        "length_m": 404.0,
+        "elevation_change_m": 86.62381122355964
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 148.6,
+        "elevation_change_m": 253.00398343195047
+      },
+      {
+        "type": "straight",
+        "length_m": 70.3,
+        "elevation_change_m": 82.49199606020375
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 114.7,
+        "elevation_change_m": -2.6783683241765175
+      },
+      {
+        "type": "straight",
+        "length_m": 598.9,
+        "elevation_change_m": -240.2207641557161
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 131.3,
+        "elevation_change_m": -75.03860264100695
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 91.9,
+        "elevation_change_m": 22.682492895309224
+      },
+      {
+        "type": "straight",
+        "length_m": 233.8,
+        "elevation_change_m": -62.87189961392414
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 36.1,
+        "elevation_change_m": -59.15951620960368
+      },
+      {
+        "type": "straight",
+        "length_m": 174.7,
+        "elevation_change_m": -67.75418848048685
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 136.0,
+        "elevation_change_m": 32.55077291664202
+      },
+      {
+        "type": "straight",
+        "length_m": 73.8,
+        "elevation_change_m": 22.278977393472815
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 11.5,
+        "elevation_change_m": 10.863591809378704
+      },
+      {
+        "type": "straight",
+        "length_m": 472.0,
+        "elevation_change_m": -38.02796664259222
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 56.7,
+        "elevation_change_m": -74.58054899770559
+      },
+      {
+        "type": "straight",
+        "length_m": 78.9,
+        "elevation_change_m": -37.01475180374928
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 60.4,
+        "elevation_change_m": -16.69620075362218
+      }
+    ]
+  },
+  "French Grand Prix": {
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 426.7,
+        "elevation_change_m": -44.79927878365652
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 144.9,
+        "elevation_change_m": -23.22465775929777
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 151.5,
+        "elevation_change_m": -18.22131779043775
+      },
+      {
+        "type": "straight",
+        "length_m": 368.1,
+        "elevation_change_m": -52.57830209086205
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 82.0,
+        "elevation_change_m": 1.9108635944867274
+      },
+      {
+        "type": "straight",
+        "length_m": 8.6,
+        "elevation_change_m": -0.4372967003891972
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 26.8,
+        "elevation_change_m": -1.5063252126692532
+      },
+      {
+        "type": "straight",
+        "length_m": 62.2,
+        "elevation_change_m": 4.68630442873382
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 25.2,
+        "elevation_change_m": 2.765751613197608
+      },
+      {
+        "type": "straight",
+        "length_m": 5.9,
+        "elevation_change_m": 0.3324259764276576
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 111.2,
+        "elevation_change_m": 24.217160941286238
+      },
+      {
+        "type": "straight",
+        "length_m": 82.4,
+        "elevation_change_m": 10.185982066282122
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 53.4,
+        "elevation_change_m": 9.42889612054114
+      },
+      {
+        "type": "straight",
+        "length_m": 929.4,
+        "elevation_change_m": 111.39258837161742
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 125.1,
+        "elevation_change_m": 4.43369207716205
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 163.0,
+        "elevation_change_m": 65.57563980211398
+      },
+      {
+        "type": "straight",
+        "length_m": 653.6,
+        "elevation_change_m": -32.286275710521295
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 38.9,
+        "elevation_change_m": -28.13377087180197
+      },
+      {
+        "type": "straight",
+        "length_m": 372.2,
+        "elevation_change_m": 70.43181127045591
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 139.1,
+        "elevation_change_m": -38.735076593450685
+      },
+      {
+        "type": "straight",
+        "length_m": 163.6,
+        "elevation_change_m": -27.078282797064276
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 169.5,
+        "elevation_change_m": -16.73311707481298
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 175.4,
+        "elevation_change_m": -13.660423373874437
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 172.0,
+        "elevation_change_m": -5.754582317884342
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 162.1,
+        "elevation_change_m": 0.0
+      }
+    ]
+  },
+  "Hungarian Grand Prix": {
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 630.5,
+        "elevation_change_m": -85.05904099008058
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 163.4,
+        "elevation_change_m": -45.98122640888823
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 86.1,
+        "elevation_change_m": -19.746137482003178
+      },
+      {
+        "type": "straight",
+        "length_m": 142.8,
+        "elevation_change_m": -86.64441195891732
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 110.8,
+        "elevation_change_m": -102.87886074723656
+      },
+      {
+        "type": "straight",
+        "length_m": 27.0,
+        "elevation_change_m": -4.076759130690107
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 55.7,
+        "elevation_change_m": 4.263238621035498
+      },
+      {
+        "type": "straight",
+        "length_m": 301.6,
+        "elevation_change_m": 126.13867867033696
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 153.4,
+        "elevation_change_m": 45.53719971674491
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 156.1,
+        "elevation_change_m": 67.51327473414085
+      },
+      {
+        "type": "straight",
+        "length_m": 165.7,
+        "elevation_change_m": 9.916717568404692
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 38.3,
+        "elevation_change_m": 4.9431598990290695
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 178.6,
+        "elevation_change_m": 38.070388108713814
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 55.6,
+        "elevation_change_m": 13.913801083817361
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 163.8,
+        "elevation_change_m": 4.616499137825485
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 162.2,
+        "elevation_change_m": -58.47500233802566
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 149.7,
+        "elevation_change_m": 26.97419006299606
+      },
+      {
+        "type": "straight",
+        "length_m": 198.9,
+        "elevation_change_m": 57.764490955609745
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 71.5,
+        "elevation_change_m": 4.751515417006885
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 130.8,
+        "elevation_change_m": -1.54171491388297
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 104.2,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "straight",
+        "length_m": 60.9,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 163.4,
+        "elevation_change_m": 0.0
+      }
+    ]
+  },
+  "Belgian Grand Prix": {
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 372.2,
+        "elevation_change_m": 83.92535132063858
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 160.2,
+        "elevation_change_m": -165.71392569975842
+      },
+      {
+        "type": "straight",
+        "length_m": 467.3,
+        "elevation_change_m": -100.41804988517379
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 96.2,
+        "elevation_change_m": 182.84015500337273
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 139.8,
+        "elevation_change_m": 112.37635270162536
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 179.0,
+        "elevation_change_m": 144.12578784307607
+      },
+      {
+        "type": "straight",
+        "length_m": 868.3,
+        "elevation_change_m": 270.05982361742826
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 140.3,
+        "elevation_change_m": -121.95768370498354
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 178.1,
+        "elevation_change_m": -221.89281894387204
+      },
+      {
+        "type": "straight",
+        "length_m": 10.3,
+        "elevation_change_m": -7.561821304533623
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 9.3,
+        "elevation_change_m": -12.018448354356224
+      },
+      {
+        "type": "straight",
+        "length_m": 327.2,
+        "elevation_change_m": -226.33722440355996
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 58.6,
+        "elevation_change_m": -70.91827997033306
+      },
+      {
+        "type": "straight",
+        "length_m": 163.2,
+        "elevation_change_m": -114.55233187411659
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 39.9,
+        "elevation_change_m": -45.083619560743045
+      },
+      {
+        "type": "straight",
+        "length_m": 366.3,
+        "elevation_change_m": -94.65389715914625
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 131.3,
+        "elevation_change_m": 17.680362395448356
+      },
+      {
+        "type": "straight",
+        "length_m": 45.3,
+        "elevation_change_m": -3.094814396780748
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 87.0,
+        "elevation_change_m": -17.97908077468219
+      },
+      {
+        "type": "straight",
+        "length_m": 339.7,
+        "elevation_change_m": -89.45789517287403
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 3.6,
+        "elevation_change_m": 0.14217925084676608
+      },
+      {
+        "type": "straight",
+        "length_m": 29.6,
+        "elevation_change_m": 2.080998938787161
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 152.6,
+        "elevation_change_m": 79.97237334794409
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 172.1,
+        "elevation_change_m": 74.44256738181457
+      },
+      {
+        "type": "straight",
+        "length_m": 7.2,
+        "elevation_change_m": 1.464668369924766
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 104.2,
+        "elevation_change_m": 41.68655011761166
+      },
+      {
+        "type": "straight",
+        "length_m": 593.5,
+        "elevation_change_m": 137.030009451154
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 43.9,
+        "elevation_change_m": 28.57943020985931
+      },
+      {
+        "type": "straight",
+        "length_m": 118.2,
+        "elevation_change_m": 40.41901008452896
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 140.0,
+        "elevation_change_m": 75.66715509035521
+      },
+      {
+        "type": "straight",
+        "length_m": 270.7,
+        "elevation_change_m": -0.9275351372907608
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 155.0,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 172.3,
+        "elevation_change_m": 0.0
+      }
+    ]
+  },
+  "Dutch Grand Prix": {
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 349.1,
+        "elevation_change_m": 11.132999861550843
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 35.8,
+        "elevation_change_m": -5.337041478359538
+      },
+      {
+        "type": "straight",
+        "length_m": 198.6,
+        "elevation_change_m": -12.404851867757088
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 85.1,
+        "elevation_change_m": 11.407787454977324
+      },
+      {
+        "type": "straight",
+        "length_m": 52.4,
+        "elevation_change_m": -13.463123706343936
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 47.7,
+        "elevation_change_m": 35.8028671869813
+      },
+      {
+        "type": "straight",
+        "length_m": 77.0,
+        "elevation_change_m": 25.740677644648827
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 116.1,
+        "elevation_change_m": -57.308301932269046
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 177.9,
+        "elevation_change_m": 63.606327791146555
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 165.5,
+        "elevation_change_m": -53.77849112715762
+      },
+      {
+        "type": "straight",
+        "length_m": 69.5,
+        "elevation_change_m": 10.825485985662567
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 95.7,
+        "elevation_change_m": -26.963290619625013
+      },
+      {
+        "type": "straight",
+        "length_m": 157.1,
+        "elevation_change_m": -2.2354782729229328
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 85.4,
+        "elevation_change_m": -0.9732228608421565
+      },
+      {
+        "type": "straight",
+        "length_m": 39.8,
+        "elevation_change_m": -0.033985893956923974
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 110.2,
+        "elevation_change_m": 7.371794841091969
+      },
+      {
+        "type": "straight",
+        "length_m": 30.1,
+        "elevation_change_m": 1.0667905678528768
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 165.9,
+        "elevation_change_m": 18.596703558856575
+      },
+      {
+        "type": "straight",
+        "length_m": 331.6,
+        "elevation_change_m": -36.51223352072418
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 113.6,
+        "elevation_change_m": -1.539525002539449
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 117.2,
+        "elevation_change_m": 17.28808181392617
+      },
+      {
+        "type": "straight",
+        "length_m": 53.9,
+        "elevation_change_m": 12.512692081614205
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 171.8,
+        "elevation_change_m": 6.528724973773933
+      },
+      {
+        "type": "straight",
+        "length_m": 36.5,
+        "elevation_change_m": -5.122858458215433
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 119.2,
+        "elevation_change_m": -6.208534603017711
+      }
+    ]
+  },
+  "Italian Grand Prix": {
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 885.4,
+        "elevation_change_m": 47.53918735519187
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 110.4,
+        "elevation_change_m": 10.603526666300695
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 167.6,
+        "elevation_change_m": 6.9326949840283305
+      },
+      {
+        "type": "straight",
+        "length_m": 231.1,
+        "elevation_change_m": 8.638432606207743
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 146.9,
+        "elevation_change_m": 20.266120055753618
+      },
+      {
+        "type": "straight",
+        "length_m": 388.6,
+        "elevation_change_m": -8.517472119764989
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 172.9,
+        "elevation_change_m": -19.821581553653004
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 175.8,
+        "elevation_change_m": -7.9179536650162845
+      },
+      {
+        "type": "straight",
+        "length_m": 152.9,
+        "elevation_change_m": -3.9213243642655016
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 67.1,
+        "elevation_change_m": 0.08914402312461789
+      },
+      {
+        "type": "straight",
+        "length_m": 173.4,
+        "elevation_change_m": -1.06442411422654
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 83.7,
+        "elevation_change_m": -35.29239061941189
+      },
+      {
+        "type": "straight",
+        "length_m": 860.2,
+        "elevation_change_m": -0.3196473059406344
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 167.9,
+        "elevation_change_m": -18.065364189329557
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 175.9,
+        "elevation_change_m": -17.841295205464576
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 173.6,
+        "elevation_change_m": -8.444119403371815
+      },
+      {
+        "type": "straight",
+        "length_m": 820.5,
+        "elevation_change_m": 25.618964607547923
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 111.6,
+        "elevation_change_m": 0.0
+      }
+    ]
+  },
+  "Singapore Grand Prix": {
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 401.1,
+        "elevation_change_m": -1.8130619390985316
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 54.7,
+        "elevation_change_m": -2.183187522973185
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 156.4,
+        "elevation_change_m": 0.8494543648390902
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 135.3,
+        "elevation_change_m": 2.4871640472224215
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 91.9,
+        "elevation_change_m": 2.456371308629315
+      },
+      {
+        "type": "straight",
+        "length_m": 98.1,
+        "elevation_change_m": -1.795232655014587
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 103.7,
+        "elevation_change_m": 2.678660502953676
+      },
+      {
+        "type": "straight",
+        "length_m": 294.4,
+        "elevation_change_m": 1.2425259861528843
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 43.2,
+        "elevation_change_m": 0.9525346189464017
+      },
+      {
+        "type": "straight",
+        "length_m": 186.2,
+        "elevation_change_m": 2.236535843425088
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 176.3,
+        "elevation_change_m": 7.512769176119775
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 138.2,
+        "elevation_change_m": 0.9956916269848364
+      },
+      {
+        "type": "straight",
+        "length_m": 19.9,
+        "elevation_change_m": -0.472995091121021
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 60.4,
+        "elevation_change_m": -4.020080591077914
+      },
+      {
+        "type": "straight",
+        "length_m": 270.3,
+        "elevation_change_m": 7.010936759236557
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 105.8,
+        "elevation_change_m": 22.86151354035877
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 155.1,
+        "elevation_change_m": -21.7396142010478
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 155.1,
+        "elevation_change_m": -19.273682723842768
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 37.1,
+        "elevation_change_m": 3.263824479244988
+      },
+      {
+        "type": "straight",
+        "length_m": 516.2,
+        "elevation_change_m": -0.8700176449073354
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 9.6,
+        "elevation_change_m": -1.3908619193963716
+      },
+      {
+        "type": "straight",
+        "length_m": 193.8,
+        "elevation_change_m": -2.014608976682723
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 25.8,
+        "elevation_change_m": 0.23128018418705665
+      },
+      {
+        "type": "straight",
+        "length_m": 440.8,
+        "elevation_change_m": 0.9728329843301537
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 153.8,
+        "elevation_change_m": -0.18025045783423366
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 6.8,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "straight",
+        "length_m": 218.9,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 51.1,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 114.2,
+        "elevation_change_m": 0.0
+      }
+    ]
+  },
+  "Japanese Grand Prix": {
+    "segments": [
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 68.3,
+        "elevation_change_m": -32.52945855457972
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 81.3,
+        "elevation_change_m": -41.310075259213136
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 50.1,
+        "elevation_change_m": -21.51884562511316
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 173.0,
+        "elevation_change_m": -83.79456743213473
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 172.9,
+        "elevation_change_m": 11.502965299983998
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 179.5,
+        "elevation_change_m": 90.04811793286717
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 154.6,
+        "elevation_change_m": 92.89245927572006
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 48.6,
+        "elevation_change_m": -17.209076487711513
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 52.5,
+        "elevation_change_m": 22.315807133525823
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 108.6,
+        "elevation_change_m": 113.72868587833739
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 124.6,
+        "elevation_change_m": -15.787338870874919
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 110.9,
+        "elevation_change_m": -28.243434890330832
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 111.3,
+        "elevation_change_m": -31.515377141063254
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 75.7,
+        "elevation_change_m": 10.429730956774165
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 53.0,
+        "elevation_change_m": 39.17014611782611
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 39.2,
+        "elevation_change_m": 34.99306682480176
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 116.3,
+        "elevation_change_m": 41.295739552154714
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 118.7,
+        "elevation_change_m": 13.642808230469313
+      }
+    ]
+  },
+  "United States Grand Prix": {
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 631.6,
+        "elevation_change_m": 265.1831054223592
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 126.4,
+        "elevation_change_m": -163.35082652773053
+      },
+      {
+        "type": "straight",
+        "length_m": 10.3,
+        "elevation_change_m": -5.247523494519783
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 155.7,
+        "elevation_change_m": 4.887119769872015
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 156.6,
+        "elevation_change_m": -25.25625796502368
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 175.1,
+        "elevation_change_m": 20.52433026045037
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 171.5,
+        "elevation_change_m": 117.28523757039056
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 160.2,
+        "elevation_change_m": -121.8867548500998
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 154.8,
+        "elevation_change_m": 22.575330416083943
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 169.3,
+        "elevation_change_m": -55.9518658470638
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 156.2,
+        "elevation_change_m": 9.573656554967329
+      },
+      {
+        "type": "straight",
+        "length_m": 20.9,
+        "elevation_change_m": -3.9892811257323046
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 52.2,
+        "elevation_change_m": -12.123509714651618
+      },
+      {
+        "type": "straight",
+        "length_m": 255.9,
+        "elevation_change_m": 6.647414598228124
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 90.5,
+        "elevation_change_m": -13.086215606835367
+      },
+      {
+        "type": "straight",
+        "length_m": 1015.9,
+        "elevation_change_m": 24.38111584033686
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 112.0,
+        "elevation_change_m": -58.28362770440094
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 179.8,
+        "elevation_change_m": -45.588403285934646
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 90.5,
+        "elevation_change_m": 35.79120090300739
+      },
+      {
+        "type": "straight",
+        "length_m": 49.0,
+        "elevation_change_m": -0.4948155779688932
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 79.9,
+        "elevation_change_m": -1.4287973424150096
+      },
+      {
+        "type": "straight",
+        "length_m": 85.8,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 39.4,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 116.5,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 54.8,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "straight",
+        "length_m": 80.2,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 178.7,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "straight",
+        "length_m": 48.4,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 114.8,
+        "elevation_change_m": 0.0
+      }
+    ]
+  },
+  "Mexico City Grand Prix": {
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 1192.5,
+        "elevation_change_m": -4.9066470413672505
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 91.1,
+        "elevation_change_m": 2.0226233272333047
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 171.6,
+        "elevation_change_m": 2.8759926642960636
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 171.6,
+        "elevation_change_m": 5.0296596299958765
+      },
+      {
+        "type": "straight",
+        "length_m": 398.3,
+        "elevation_change_m": 7.036002746088343
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 167.0,
+        "elevation_change_m": -8.138965067450044
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 165.8,
+        "elevation_change_m": -3.6695640600446495
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 108.8,
+        "elevation_change_m": -0.15584198783835745
+      },
+      {
+        "type": "straight",
+        "length_m": 124.8,
+        "elevation_change_m": -0.3650513843203953
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 134.1,
+        "elevation_change_m": -1.3843640732084168
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 166.7,
+        "elevation_change_m": 0.17301274063720484
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 168.1,
+        "elevation_change_m": -3.8035757047509833
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 179.2,
+        "elevation_change_m": 4.1817132596588635
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 163.8,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "straight",
+        "length_m": 264.1,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 170.5,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 146.3,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 161.6,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 165.0,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 121.0,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 84.5,
+        "elevation_change_m": 0.0
+      }
+    ]
+  },
+  "Sao Paulo Grand Prix": {
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 378.3,
+        "elevation_change_m": 18.241798698117236
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 88.9,
+        "elevation_change_m": -132.14097760584264
+      },
+      {
+        "type": "straight",
+        "length_m": 103.6,
+        "elevation_change_m": -22.169703181424666
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 6.4,
+        "elevation_change_m": -2.0395169102248474
+      },
+      {
+        "type": "straight",
+        "length_m": 6.1,
+        "elevation_change_m": -1.113780997388858
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 35.5,
+        "elevation_change_m": -7.540011136336034
+      },
+      {
+        "type": "straight",
+        "length_m": 397.8,
+        "elevation_change_m": -96.43513640759375
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 88.8,
+        "elevation_change_m": -31.313268902221353
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 71.0,
+        "elevation_change_m": -25.754063952320394
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 164.8,
+        "elevation_change_m": -69.31395594224887
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 102.3,
+        "elevation_change_m": 66.05043307552478
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 110.1,
+        "elevation_change_m": 98.6862022113819
+      },
+      {
+        "type": "straight",
+        "length_m": 1782.4,
+        "elevation_change_m": 212.7676590545043
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 156.5,
+        "elevation_change_m": -31.481286301484943
+      },
+      {
+        "type": "straight",
+        "length_m": 92.7,
+        "elevation_change_m": 10.225687906143321
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 173.1,
+        "elevation_change_m": 13.360235044105139
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 24.9,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 120.2,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 127.0,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "straight",
+        "length_m": 546.8,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 55.3,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 141.0,
+        "elevation_change_m": 0.0
+      }
+    ]
+  },
+  "Abu Dhabi Grand Prix": {
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 376.9,
+        "elevation_change_m": 7.06535391292087
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 12.0,
+        "elevation_change_m": 1.2126727060107498
+      },
+      {
+        "type": "straight",
+        "length_m": 175.3,
+        "elevation_change_m": 22.0651332216176
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 77.5,
+        "elevation_change_m": 57.15922453608081
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 154.6,
+        "elevation_change_m": -4.622258383311475
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 154.9,
+        "elevation_change_m": -54.93233567225198
+      },
+      {
+        "type": "straight",
+        "length_m": 173.7,
+        "elevation_change_m": 6.279563547033433
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 92.6,
+        "elevation_change_m": -22.09650295762259
+      },
+      {
+        "type": "straight",
+        "length_m": 996.8,
+        "elevation_change_m": -5.597865763048986
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 126.7,
+        "elevation_change_m": 21.699042976738298
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 164.7,
+        "elevation_change_m": -17.23041987395743
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 169.1,
+        "elevation_change_m": -2.3322410104771336
+      },
+      {
+        "type": "straight",
+        "length_m": 554.7,
+        "elevation_change_m": 2.0753891485596796
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 122.6,
+        "elevation_change_m": -3.7159125570356935
+      },
+      {
+        "type": "straight",
+        "length_m": 128.9,
+        "elevation_change_m": 0.8170454993679073
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 104.8,
+        "elevation_change_m": 5.7343895659905115
+      },
+      {
+        "type": "straight",
+        "length_m": 38.3,
+        "elevation_change_m": -6.2195115872688405
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 48.0,
+        "elevation_change_m": 0.15621931004443468
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 114.8,
+        "elevation_change_m": 9.697267743324232
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 168.5,
+        "elevation_change_m": -0.40228846950259367
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 96.6,
+        "elevation_change_m": -17.103294442819845
+      },
+      {
+        "type": "straight",
+        "length_m": 44.5,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 167.3,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 89.3,
+        "elevation_change_m": 0.0
+      }
+    ]
+  },
+  "Chinese Grand Prix": {
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 577.3,
+        "elevation_change_m": 24.79744669266296
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 156.6,
+        "elevation_change_m": -10.491900213274647
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 39.8,
+        "elevation_change_m": -12.305652991030968
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 157.0,
+        "elevation_change_m": 0.7204765512964855
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 52.0,
+        "elevation_change_m": 11.817801987132441
+      },
+      {
+        "type": "straight",
+        "length_m": 119.1,
+        "elevation_change_m": 5.1420565114892725
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 172.4,
+        "elevation_change_m": -14.379667445728558
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 105.8,
+        "elevation_change_m": 2.5384967084954724
+      },
+      {
+        "type": "straight",
+        "length_m": 374.6,
+        "elevation_change_m": 16.39771262309145
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 9.5,
+        "elevation_change_m": 1.0213097561181144
+      },
+      {
+        "type": "straight",
+        "length_m": 109.2,
+        "elevation_change_m": -4.55928534620088
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 175.4,
+        "elevation_change_m": -18.69890134569377
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 162.6,
+        "elevation_change_m": -0.0005394534570370979
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 78.1,
+        "elevation_change_m": 13.727835403451422
+      },
+      {
+        "type": "straight",
+        "length_m": 340.4,
+        "elevation_change_m": -0.9417673358817353
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 81.8,
+        "elevation_change_m": -6.258326971539816
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 169.8,
+        "elevation_change_m": -6.527201642572862
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 161.6,
+        "elevation_change_m": 0.0025470195895422876
+      },
+      {
+        "type": "straight",
+        "length_m": 1074.8,
+        "elevation_change_m": 11.238688252348936
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 160.3,
+        "elevation_change_m": -13.527198622912579
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 75.9,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "straight",
+        "length_m": 92.2,
+        "elevation_change_m": 0.0
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 147.8,
+        "elevation_change_m": 0.0
+      }
+    ]
+  },
+  "Las Vegas Grand Prix": {
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 286.7,
+        "elevation_change_m": -0.48599527875649073
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 84.5,
+        "elevation_change_m": -0.5075672915800169
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 94.0,
+        "elevation_change_m": -5.1977000541292
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 149.7,
+        "elevation_change_m": -12.377087406697683
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 62.0,
+        "elevation_change_m": 1.7127171483143684
+      },
+      {
+        "type": "straight",
+        "length_m": 766.8,
+        "elevation_change_m": -29.356823791014904
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 47.0,
+        "elevation_change_m": -5.330004378132799
+      },
+      {
+        "type": "straight",
+        "length_m": 85.6,
+        "elevation_change_m": 2.8343002167193845
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 156.0,
+        "elevation_change_m": -12.930244691789994
+      },
+      {
+        "type": "straight",
+        "length_m": 26.0,
+        "elevation_change_m": -1.9043802683945614
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 68.7,
+        "elevation_change_m": 8.90077487317194
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 34.6,
+        "elevation_change_m": 5.601608638191465
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 159.5,
+        "elevation_change_m": 28.77120528535852
+      },
+      {
+        "type": "straight",
+        "length_m": 311.5,
+        "elevation_change_m": -1.791634715854343
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 12.1,
+        "elevation_change_m": 1.451205836497138
+      },
+      {
+        "type": "straight",
+        "length_m": 269.9,
+        "elevation_change_m": 13.55492737537952
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 5.1,
+        "elevation_change_m": 0.7474708116005786
+      },
+      {
+        "type": "straight",
+        "length_m": 146.6,
+        "elevation_change_m": 15.267620100984459
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 86.7,
+        "elevation_change_m": 16.42790279701967
+      },
+      {
+        "type": "straight",
+        "length_m": 641.5,
+        "elevation_change_m": 47.862006137131175
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 38.8,
+        "elevation_change_m": 0.9702943384072569
+      },
+      {
+        "type": "straight",
+        "length_m": 1113.7,
+        "elevation_change_m": 13.37002593781017
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 38.8,
+        "elevation_change_m": -4.605332795615141
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 136.2,
+        "elevation_change_m": -21.157811371349453
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 172.3,
+        "elevation_change_m": -38.47950277758173
+      },
+      {
+        "type": "straight",
+        "length_m": 550.8,
+        "elevation_change_m": -23.925619799052583
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 40.1,
+        "elevation_change_m": 0.0
+      }
+    ]
+  },
+  "Qatar Grand Prix": {
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 789.5,
+        "elevation_change_m": -14.352170224807196
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 166.4,
+        "elevation_change_m": -1.6676076420792043
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 169.7,
+        "elevation_change_m": 0.6776821422364776
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 145.4,
+        "elevation_change_m": -4.234949205840408
+      },
+      {
+        "type": "straight",
+        "length_m": 236.7,
+        "elevation_change_m": 3.1295446941150686
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 78.9,
+        "elevation_change_m": 8.529476273542812
+      },
+      {
+        "type": "straight",
+        "length_m": 18.3,
+        "elevation_change_m": 0.4158928076068378
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 75.9,
+        "elevation_change_m": -0.8599401308057111
+      },
+      {
+        "type": "straight",
+        "length_m": 139.2,
+        "elevation_change_m": 7.999502688119264
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 117.1,
+        "elevation_change_m": 1.0529759953302573
+      },
+      {
+        "type": "straight",
+        "length_m": 170.6,
+        "elevation_change_m": -3.8645921976564352
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 140.2,
+        "elevation_change_m": -4.626570080918526
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 122.2,
+        "elevation_change_m": -1.1961034819623535
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 177.1,
+        "elevation_change_m": 11.106525197580709
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 166.2,
+        "elevation_change_m": -0.16665500384561938
+      },
+      {
+        "type": "straight",
+        "length_m": 116.0,
+        "elevation_change_m": -3.296019101801363
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 73.4,
+        "elevation_change_m": 2.92260670050797
+      },
+      {
+        "type": "straight",
+        "length_m": 212.4,
+        "elevation_change_m": 11.302175869602905
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 21.7,
+        "elevation_change_m": 2.340468303067979
+      },
+      {
+        "type": "straight",
+        "length_m": 111.9,
+        "elevation_change_m": -1.3423834716497822
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 70.8,
+        "elevation_change_m": -5.664582286747958
+      },
+      {
+        "type": "straight",
+        "length_m": 94.4,
+        "elevation_change_m": -2.7899763845904886
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 65.0,
+        "elevation_change_m": -2.5098372070206096
+      },
+      {
+        "type": "straight",
+        "length_m": 90.7,
+        "elevation_change_m": 1.7328590981304899
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 167.7,
+        "elevation_change_m": 14.892092477340867
+      },
+      {
+        "type": "straight",
+        "length_m": 176.8,
+        "elevation_change_m": -10.328053393206972
+      },
+      {
+        "type": "corner",
+        "radius_m": 100.0,
+        "angle_deg": 176.7,
+        "elevation_change_m": -10.169566730379984
+      }
+    ]
+  }
+}
